@@ -1,14 +1,10 @@
 {
   "name": "devpegar",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Plataforma full stack y proyecto de aprendizaje profesional con JavaScript",
+  "type": "module",
   "scripts": {
-    "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module"
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  }
 }
